@@ -1,4 +1,4 @@
-# LiDAR-IMU SLAM Pipeline
+[# LiDAR-IMU SLAM Pipeline
 ![SLAM Output](slam_output.png)
 StrayScanner 데이터셋을 사용한 실시간 LiDAR-IMU SLAM 및 데이터 후처리 파이프라인입니다.
 
@@ -45,3 +45,4 @@ python LiDAR_IMU_SLAM.py data/
 ```bash
 python post_processor.py data/ --integrate
 ```
+](https://qrcodecreator.com/dashboard/builder/url/6636658/design)
